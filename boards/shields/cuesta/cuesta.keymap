@@ -97,7 +97,7 @@
                 &kp Q       &kp W       &kp E       &kp R       &kp BSPC    &kp Y       &kp U       &kp I       &kp O       &kp P 
                 &kp A       &kp S       &kp D       &kp F       &kp T       &kp G       &kp H       &kp J       &kp K       &kp L 
                 cl(Z)       al(X)       gl(C)       sl(V)       &kp ENTER   &kp B       sr(N)       gr(M)       ar(COMMA)   cr(DOT) 
-                &sm LSHFT   &sm LCTRL   &capwrd             &lsm MA SPACE   &lkp NA LSHFT           &mo FN      &vold       &volu 
+                &sm LSHFT   &sm LCTRL   &capwrd             &lkp MA SPACE   &lsm NA LSHFT           &mo FN      &vold       &volu 
             >; 
         };
 
