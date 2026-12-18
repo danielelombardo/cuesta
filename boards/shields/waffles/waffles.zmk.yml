@@ -1,0 +1,10 @@
+file_format: "1"
+id: waffles
+name: _waffles
+type: shield
+features:
+  - keys
+siblings:
+  - waffles_left
+  - waffles_right
+  - waffles_dongle

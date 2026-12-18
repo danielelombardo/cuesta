@@ -1,0 +1,31 @@
+if SHIELD_WAFFLES_DONGLE
+
+config ZMK_KEYBOARD_NAME
+	default "waffles"
+	
+config ZMK_SPLIT_ROLE_CENTRAL
+	default y
+
+config ZMK_USB
+    default y
+	
+endif
+
+
+if SHIELD_WAFFLES_LEFT || SHIELD_WAFFLES_RIGHT || SHIELD_WAFFLES_DONGLE 
+
+config ZMK_SPLIT
+	default y
+
+config ZMK_POINTING
+    default y
+
+endif
+
+
+if SHIELD_WAFFLES_LEFT || SHIELD_WAFFLES_RIGHT 
+
+config ZMK_SLEEP
+    default y
+
+endif
