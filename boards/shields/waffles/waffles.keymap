@@ -124,9 +124,9 @@
         mat {
             display-name = "/12";
             bindings = < 
-                ____        &kp GRAVE   &kp N1      &kp N2      &kp N3      &kp BSPC    xxxx        &kp BSLH    &kp SQT     &kp MINUS   &kp RBKT 
-                ____        &kp N0      &kp N4      &kp N5      &kp N6      &kp TAB     xxxx        &kp SLASH   &kp SEMI    &kp EQUAL   &kp LBKT 
-                ____        cl(DOT)     al(N7)      gl(N8)      sl(N9)      &kp ENTER   xxxx        sr(NUHS)    gr(NUBS)    ____        ____ 
+                ____        &kp GRAVE   &kp N1      &kp N2      &kp N3      &kp BSPC    xxxx        &kp BSLH    &kp SQT     &kp MINUS   &kp RBKT    ____ 
+                ____        &kp N0      &kp N4      &kp N5      &kp N6      &kp TAB     xxxx        &kp SLASH   &kp SEMI    &kp EQUAL   &kp LBKT    ____ 
+                ____        cl(DOT)     al(N7)      gl(N8)      sl(N9)      &kp ENTER   xxxx        sr(NUHS)    gr(NUBS)    ____        ____        ____ 
                                         &mkp MB4    &mkp MB5    ____        ____        ____        ____        &vold       &volu 
             >; 
         };
@@ -134,9 +134,9 @@
         nav {
             display-name = "nav";
             bindings = < 
-                ____        &kp INS     &kp CAPS    &key_repeat &kp PSCRN   &kp BSPC    xxxx        &kp BSPC    &kp ENTER   &kp TAB     &kp DEL     ____
-                ____        md(Z)       md(X)       md(C)       md(V)       &kp TAB     xxxx        &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   ____
-                ____        &sm LCTRL   &sm LALT    &sm LGUI    &sm LSHFT   &kp ENTER   xxxx        &kp HOME    &kp PG_DN   &kp PG_UP   &kp END     ____
+                ____        &kp INS     &kp CAPS    &key_repeat &kp PSCRN   &kp BSPC    xxxx        &kp BSPC    &kp ENTER   &kp TAB     &kp DEL     ____ 
+                ____        md(Z)       md(X)       md(C)       md(V)       &kp TAB     xxxx        &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   ____ 
+                ____        &sm LCTRL   &sm LALT    &sm LGUI    &sm LSHFT   &kp ENTER   xxxx        &kp HOME    &kp PG_DN   &kp PG_UP   &kp END     ____ 
                                         &mkp MB4    &mkp MB5    ____        ____        ____        ____        ____        ____ 
             >; 
         };
