@@ -17,7 +17,7 @@
 #define FN 1
 #define MU 2
 #define MA 3
-#define NA 4
+#define NV 4
 
 // Home Row Mods
 #define KEYS_L 0 1 2 3 4 10 11 12 13 14 20 21 22 23 24  // Left-hand keys
@@ -94,19 +94,19 @@
             display-name = "ABC";
             bindings = < 
             //  1           2           3           4           5           6           7           8           9           10          11          12
-                &kp ESC     &kp Q       &kp W       &kp E       &kp R       &kp T       &kp Y       &kp U       &kp I       &kp O       &kp P       &kp BSLH
+                &kp ESC     &kp Q       &kp W       &kp E       &kp R       &kp T       &kp Y       &kp U       &kp I       &kp O       &kp P       &kp MINUS
                 &capwrd     &kp A       &kp S       &kp D       &kp F       &kp BSPC    &kp G       &kp H       &kp J       &kp K       &kp L       &kp SQT
                 &kp LCTRL   cl(Z)       al(X)       gl(C)       sl(V)       &kp ENTER   &kp B       sr(N)       gr(M)       ar(COMMA)   cr(DOT)     &kp SLASH
-                                        &sm LSHFT   &sm LCTRL   &mo NA  &lkp MA SPACE   &lsm NA LSHFT  &mo MA   &mo FN      LCKS       
+                                        &sm LSHFT   &sk LGUI    &mo MA  &lkp NV SPACE   &lsm NV LSHFT  &mo MA   &mo FN      LCKS 
             >; 
         };
 
         fun {
             display-name = "fn+";
             bindings = < 
-                ____        xxxx        &kp F1      &kp F2      &kp F3      &kp BSPC    &aim AIM_ON &kp F11     &kp F12     &kp F13     &aim AIM_OFF    xxxx
-                ____        &kp F10     &kp F4      &kp F5      &kp F6      &kp TAB     xxxx        &kp F14     &kp F15     &kp F16     &kp F20         xxxx
-                ____        cl(K_CANCEL) al(F7)     gl(F8)      sl(F9)      &kp ENTER   xxxx        sr(F17)     gr(F18)     ar(F19)     cr(K_CANCEL)    xxxx
+                ____        xxxx        &kp F1      &kp F2      &kp F3      xxxx        &aim AIM_ON &kp F11     &kp F12     &kp F13     &aim AIM_OFF    xxxx
+                ____        &kp F10     &kp F4      &kp F5      &kp F6      ____        xxxx        &kp F14     &kp F15     &kp F16     &kp F20         xxxx
+                ____        cl(K_CANCEL) al(F7)     gl(F8)      sl(F9)      ____        xxxx        sr(F17)     gr(F18)     ar(F19)     cr(K_CANCEL)    xxxx
                                         ____        ____        ____        ____        ____        ____        ____        &tog MU 
              >; 
         };
@@ -124,9 +124,9 @@
         mat {
             display-name = "/12";
             bindings = < 
-                ____        &kp GRAVE   &kp N1      &kp N2      &kp N3      &kp BSPC    xxxx        &kp BSLH    &kp SQT     &kp MINUS   &kp RBKT    ____ 
-                ____        &kp N0      &kp N4      &kp N5      &kp N6      &kp TAB     xxxx        &kp SLASH   &kp SEMI    &kp EQUAL   &kp LBKT    ____ 
-                ____        cl(DOT)     al(N7)      gl(N8)      sl(N9)      &kp ENTER   xxxx        sr(NUHS)    gr(NUBS)    ____        ____        ____ 
+                ____        &kp GRAVE   &kp N1      &kp N2      &kp N3      xxxx        xxxx        &kp BSLH    &kp SQT     &kp MINUS   &kp RBKT    ____ 
+                ____        &kp N0      &kp N4      &kp N5      &kp N6      ____        xxxx        &kp SLASH   &kp SEMI    &kp EQUAL   &kp LBKT    ____ 
+                ____        cl(DOT)     al(N7)      gl(N8)      sl(N9)      ____        xxxx        sr(NUHS)    gr(NUBS)    ____        ____        ____ 
                                         &mkp MB4    &mkp MB5    ____        ____        ____        ____        &vold       &volu 
             >; 
         };
@@ -134,9 +134,9 @@
         nav {
             display-name = "nav";
             bindings = < 
-                ____        &kp INS     &kp CAPS    &key_repeat &kp PSCRN   &kp BSPC    xxxx        &kp BSPC    &kp ENTER   &kp TAB     &kp DEL     ____ 
-                ____        md(Z)       md(X)       md(C)       md(V)       &kp TAB     xxxx        &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   ____ 
-                ____        &sm LCTRL   &sm LALT    &sm LGUI    &sm LSHFT   &kp ENTER   xxxx        &kp HOME    &kp PG_DN   &kp PG_UP   &kp END     ____ 
+                ____        xxxx        &kp INS     &key_repeat &kp PSCRN   xxxx        xxxx        &kp BSPC    &kp ENTER   &kp TAB     &kp DEL     ____ 
+                &kp CAPS    &sm LCTRL   &sm LALT    &sm LGUI    &sm LSHFT   &kp TAB     xxxx        &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   ____ 
+                ____        md(Z)       md(X)       md(C)       md(V)       ____        xxxx        &kp HOME    &kp PG_DN   &kp PG_UP   &kp END     ____ 
                                         &mkp MB4    &mkp MB5    ____        ____        ____        ____        ____        ____ 
             >; 
         };
