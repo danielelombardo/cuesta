@@ -96,8 +96,8 @@
             //  1           2           3           4           5           6           7           8           9           10          11          12
                 &kp ESC     &kp Q       &kp W       &kp E       &kp R       &kp T       &kp Y       &kp U       &kp I       &kp O       &kp P       &kp MINUS
                 &capwrd     &kp A       &kp S       &kp D       &kp F       &kp BSPC    &kp G       &kp H       &kp J       &kp K       &kp L       &kp SQT
-                &kp LCTRL   cl(Z)       al(X)       gl(C)       sl(V)       &kp ENTER   &kp B       sr(N)       gr(M)       ar(COMMA)   cr(DOT)     &kp SLASH
-                                        &sm LSHFT   &sk LGUI    &mo MA  &lkp NV SPACE   &lsm NV LSHFT  &mo MA   &mo FN      LCKS 
+                &kp TAB     cl(Z)       al(X)       gl(C)       sl(V)       &kp ENTER   &kp B       sr(N)       gr(M)       ar(COMMA)   cr(DOT)     &kp SLASH
+                                        &kp LGUI    &kp LCTRL   &mo MA  &lkp NV SPACE   &lsm NV LSHFT  &mo MA   &mo FN      LCKS 
             >; 
         };
 
@@ -135,8 +135,8 @@
             display-name = "nav";
             bindings = < 
                 ____        xxxx        &kp INS     &key_repeat &kp PSCRN   xxxx        xxxx        &kp BSPC    &kp ENTER   &kp TAB     &kp DEL     ____ 
-                &kp CAPS    &sm LCTRL   &sm LALT    &sm LGUI    &sm LSHFT   &kp TAB     xxxx        &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   ____ 
-                ____        md(Z)       md(X)       md(C)       md(V)       ____        xxxx        &kp HOME    &kp PG_DN   &kp PG_UP   &kp END     ____ 
+                &kp CAPS    md(Z)       md(X)       md(C)       md(V)       ____        xxxx        &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   ____ 
+                ____        &sm LCTRL   &sm LALT    &sm LGUI    &sm LSHFT   ____        xxxx        &kp HOME    &kp PG_DN   &kp PG_UP   &kp END     ____ 
                                         &mkp MB4    &mkp MB5    ____        ____        ____        ____        ____        ____ 
             >; 
         };
